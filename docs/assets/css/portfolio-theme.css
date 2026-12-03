@@ -589,6 +589,15 @@ h6,
   font-size: 34px;
 }
 
+.project-copy h3 {
+  margin: 10px 0 12px;
+  font-size: 24px;
+}
+
+.additional-work .m-titles {
+  margin-bottom: 45px;
+}
+
 .project-copy p {
   margin: 0 0 24px;
   color: #a3a5a7;
