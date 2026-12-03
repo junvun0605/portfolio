@@ -284,10 +284,17 @@ h6,
 .lui-section .skill-grid {
   margin-top: 0;
   margin-bottom: 0;
+  row-gap: 24px;
+}
+
+.service-grid > div,
+.skill-grid > div {
+  display: flex;
 }
 
 .service-grid .services-item {
-  height: 100%;
+  width: 100%;
+  margin-bottom: 0;
   min-height: 295px;
   padding: 28px;
   border: 1px solid rgba(255,255,255,.08);
@@ -311,7 +318,8 @@ h6,
 }
 
 .skill-grid .skills-item {
-  height: 100%;
+  width: 100%;
+  margin-bottom: 0;
   padding: 28px;
   border: 1px solid rgba(255,255,255,.1);
   border-radius: 18px;
@@ -319,7 +327,40 @@ h6,
 }
 
 .skill-grid .skills-item .name {
+  margin: 0 0 16px;
   font-size: 20px;
+  line-height: 1.3;
+}
+
+.skill-grid .skills-item .text {
+  margin: 0;
+}
+
+.service-grid .services-item > :not(.image) {
+  position: relative;
+  z-index: 1;
+}
+
+.service-grid .services-item .image {
+  opacity: .35;
+  pointer-events: none;
+}
+
+.tool-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tool-list li {
+  padding: 5px 10px;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 6px;
+  color: #eaeaea;
+  font: 500 13px/1.5 "Jost", Arial, sans-serif;
 }
 
 #works-section .works-items.works-masonry-items .works-col {
