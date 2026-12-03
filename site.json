@@ -2,20 +2,20 @@
   "site_url": "https://junvun0605.github.io/portfolio",
   "pages": {
     "index": {
-      "title": "Senior Web Developer Portfolio",
-      "description": "Chung Jun Vun \u2014 web development, animation, SEO and AI. Explore selected projects, career progression and r\u00e9sum\u00e9."
+      "title": "Chung Jun Vun — Web Developer Portfolio",
+      "description": "Chung Jun Vun builds and supports business websites, connecting development, SEO, analytics and practical AI workflows."
     },
     "about": {
       "title": "About Chung Jun Vun",
-      "description": "Career progression from Web Developer to Senior Web Developer and AI Growth Technology Specialist."
+      "description": "Learn about Chung Jun Vun's web development career, education, technical toolkit and experience in Malaysia."
     },
     "projects": {
-      "title": "Selected Website Projects",
-      "description": "Explore Jun Vun\u2019s WordPress work for Homlux, Sunstar, Whitemood and ISM Malaysia, including custom appointment booking development."
+      "title": "Selected Projects",
+      "description": "Explore Jun Vun's WordPress website work for Homlux, Sunstar, Whitemood and ISM Malaysia, including custom appointment booking development."
     },
     "contact": {
       "title": "Contact Jun Vun",
-      "description": "Contact Chung Jun Vun about development roles and technical collaboration. Download the latest r\u00e9sum\u00e9."
+      "description": "Contact Chung Jun Vun about web development roles, technical collaboration and project work."
     }
   }
 }
