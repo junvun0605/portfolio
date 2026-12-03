@@ -662,6 +662,10 @@ h6,
   text-align: center;
 }
 
+.portfolio-contact {
+  padding-top: 100px;
+}
+
 .contact-cta p {
   flex-basis: 100%;
   color: #a3a5a7;
@@ -784,6 +788,10 @@ button:focus-visible {
   .portfolio-work {
     padding-top: 0;
     padding-bottom: 80px;
+  }
+
+  .portfolio-contact {
+    padding-top: 64px;
   }
 
   .project-copy {
