@@ -378,7 +378,6 @@ h6,
 
 #works-section .works-items.works-masonry-items .works-item .image img {
   height: auto;
-  aspect-ratio: 16 / 9;
 }
 
 #works-section .works-items.works-masonry-items .works-item .desc {
