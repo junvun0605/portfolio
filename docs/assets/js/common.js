@@ -306,7 +306,7 @@ $(function() {
 	/*
 		Initialize portfolio items
 	*/
-	var $container = $('.works-items');
+	var $container = $('.works-items:not(.selected-work-grid)');
 	$container.imagesLoaded(function() {
 		$container.isotope({
 			itemSelector: '.works-col',
