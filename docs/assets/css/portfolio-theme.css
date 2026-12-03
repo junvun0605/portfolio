@@ -118,21 +118,48 @@ h6,
   background: transparent;
 }
 
-.menu-full-overlay nav {
-  position: relative;
-  z-index: 2;
+.menu-full-overlay {
+  width: min(512px, 100vw);
 }
 
 .menu-full-overlay .menu-full {
+  position: relative;
+  z-index: 2;
+  padding: 80px 40px 60px clamp(36px, 8vw, 100px);
+}
+
+.menu-full-overlay .menu-full ul {
   margin: 0;
   padding: 0;
 }
 
 .menu-full-overlay .menu-full li {
   list-style: none;
+  margin-bottom: 24px;
 }
 
-.menu-full-overlay .menu-full li.active > a {
+.menu-full-overlay .menu-full li:last-child {
+  margin-bottom: 0;
+}
+
+.menu-full-overlay .menu-full li a {
+  color: #242a32;
+  font: 600 clamp(22px, 2vw, 28px)/1.2 "Jost", Arial, sans-serif;
+  letter-spacing: .02em;
+  text-transform: none;
+  transition: color .2s ease;
+}
+
+.dark-skin .menu-full-overlay .menu-full li a {
+  color: #f5f6f7;
+}
+
+.menu-full-overlay .menu-full li a:hover,
+.menu-full-overlay .menu-full li a:focus-visible,
+.dark-skin .menu-full-overlay .menu-full li a:hover,
+.dark-skin .menu-full-overlay .menu-full li a:focus-visible,
+.menu-full-overlay .menu-full li.active > a,
+.dark-skin .menu-full-overlay .menu-full li.active > a {
   color: #29a587;
 }
 
@@ -479,15 +506,49 @@ h6,
   margin-top: 18px;
 }
 
+.portfolio-intro {
+  padding-bottom: 60px;
+}
+
+.portfolio-intro .m-titles {
+  margin-bottom: 0;
+}
+
+.portfolio-intro .m-title {
+  margin: 14px 0 0;
+  font-size: clamp(52px, 7vw, 90px);
+}
+
+.portfolio-period,
+.portfolio-eyebrow {
+  color: #29a587;
+}
+
+.portfolio-eyebrow {
+  font: 700 12px/1.4 "Jost", Arial, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.portfolio-intro .page-lead {
+  margin: 20px 0 0;
+  max-width: 650px;
+}
+
+.portfolio-work {
+  padding-top: 20px;
+}
+
 .project-grid {
-  margin-top: -30px;
+  row-gap: 30px;
 }
 
 .project-col {
-  margin-top: 30px;
+  display: flex;
 }
 
 .project-card {
+  width: 100%;
   height: 100%;
   overflow: hidden;
   border: 1px solid rgba(255,255,255,.1);
@@ -496,17 +557,14 @@ h6,
 }
 
 .project-gallery {
-  display: grid;
-  gap: 2px;
   overflow: hidden;
-  background: rgba(255,255,255,.08);
+  background: #141920;
 }
 
 .project-gallery img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 8;
-  object-fit: cover;
+  height: auto;
   transition: transform .6s cubic-bezier(.3, 0, .3, 1);
 }
 
@@ -532,12 +590,41 @@ h6,
 }
 
 .project-copy p {
-  min-height: 72px;
+  margin: 0 0 24px;
   color: #a3a5a7;
 }
 
 .project-copy .lnk {
   color: #fff;
+}
+
+.project-detail {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,.1);
+}
+
+.project-detail summary {
+  color: #c4cbd0;
+  cursor: pointer;
+  font: 500 14px/1.5 "Jost", Arial, sans-serif;
+}
+
+.project-detail summary:hover {
+  color: #29a587;
+}
+
+.project-detail summary:focus-visible {
+  outline: 2px solid #29a587;
+  outline-offset: 4px;
+}
+
+.project-detail img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 16px;
+  border-radius: 8px;
 }
 
 .contact-layout {
@@ -683,6 +770,28 @@ button:focus-visible {
   .page-intro {
     padding-top: 100px;
     padding-bottom: 55px;
+  }
+
+  .portfolio-intro {
+    padding-top: 150px;
+    padding-bottom: 42px;
+  }
+
+  .portfolio-intro .m-title {
+    font-size: clamp(34px, 10.5vw, 52px);
+  }
+
+  .portfolio-work {
+    padding-top: 0;
+    padding-bottom: 80px;
+  }
+
+  .project-copy {
+    padding: 24px;
+  }
+
+  .menu-full-overlay .menu-full {
+    padding: 20px 24px 60px;
   }
 
   .career-history {
